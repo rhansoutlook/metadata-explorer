@@ -2,49 +2,91 @@
 <html>
 
 <head>
-
     <title>AWS Metadata Explorer</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 30px;
+        }
+
+        h1 {
+            color: #232f3e;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 900px;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        th:first-child,
+        td:first-child {
+            width: 250px;
+            font-weight: bold;
+        }
+    </style>
 
 </head>
 
 <body>
 
-<h1>AWS Metadata Explorer</h1>
+    <h1>AWS Metadata Explorer</h1>
 
-<hr>
+    <table>
 
-<h2>Hostname</h2>
-<p>{{ hostname }}</p>
+        <tr>
+            <th>Property</th>
+            <th>Value</th>
+        </tr>
 
-<hr>
+        <tr>
+            <td>Hostname</td>
+            <td>{{ hostname }}</td>
+        </tr>
 
-<h2>Current Time</h2>
-<p>{{ current_time }}</p>
+        <tr>
+            <td>Current Time</td>
+            <td>{{ current_time }}</td>
+        </tr>
 
-<hr>
+        <tr>
+            <td>Python Version</td>
+            <td>{{ python_version }}</td>
+        </tr>
 
-<h2>Python Version</h2>
-<p>{{ python_version }}</p>
+        <tr>
+            <td>Operating System</td>
+            <td>{{ operating_system }}</td>
+        </tr>
 
-<hr>
+        <tr>
+            <td>Platform</td>
+            <td>{{ platform_name }}</td>
+        </tr>
 
-<h2>Operating System</h2>
-<p>{{ operating_system }}</p>
+        <tr>
+            <td>Current User</td>
+            <td>{{ current_user }}</td>
+        </tr>
 
-<hr>
+        <tr>
+            <td>Current Directory</td>
+            <td>{{ current_directory }}</td>
+        </tr>
 
-<h2>Platform</h2>
-<p>{{ platform_name }}</p>
-
-<hr>
-
-<h2>Current User</h2>
-<p>{{ current_user }}</p>
-
-<hr>
-
-<h2>Current Directory</h2>
-<p>{{ current_directory }}</p>
+    </table>
 
 </body>
 
